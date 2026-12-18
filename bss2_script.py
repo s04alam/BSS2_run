@@ -74,7 +74,7 @@ if __name__ == "__main__":
         HERE = Path(__file__).parent    # folder of this script
 
         weight_scale = 23.3131      # from get_weight_scaling (threshold 100, synapse_dac_bias 1000, i_synin_gm 800)
-        scale = 10               # Roel units -> hxtorch units (use the factor your mock runs used)
+        scale = 10               # Roel units -> hxtorch units
 
         tau_mem = 10e-6
         tau_syn = 1e-6
